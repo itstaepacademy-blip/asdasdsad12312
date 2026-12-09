@@ -1,0 +1,10 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.env
+shopco.db-journal
+.DS_Store
+.pytest_cache/
+shopco.db-wal
+shopco.db-shm
